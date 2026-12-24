@@ -1,0 +1,24 @@
+name: Calendar data correction
+description: A BS month length or anchor date looks wrong (source required)
+labels: [calendar-data]
+body:
+  - type: input
+    id: date
+    attributes:
+      label: BS year/month in question
+      placeholder: "2087, month 7 (Kartik)"
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: What should it be, and what does the library currently return?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Link to the official Patro (Nepal Panchanga Nirnayak Samiti) or another verifiable published calendar. Data changes cannot be merged without a source.
+    validations:
+      required: true

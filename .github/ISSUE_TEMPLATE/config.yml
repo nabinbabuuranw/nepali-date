@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Live demo
+    url: https://nepali-date.sites.tab.bot/
+    about: Try the converter in your browser first
+  - name: Calendar data sources
+    url: https://github.com/nabinbabuuranw/nepali-date/blob/main/DATA_SOURCES.md
+    about: How the BS month-length table was cross-checked

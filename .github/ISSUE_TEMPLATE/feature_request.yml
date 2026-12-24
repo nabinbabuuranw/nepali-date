@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a new helper or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: A real use case helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: api
+    attributes:
+      label: Proposed API (optional)
+      placeholder: "addDays(bs, 7) // -> BsDate"
+  - type: checkboxes
+    id: willing
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to implement this myself (good first issue welcome)

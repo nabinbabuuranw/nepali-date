@@ -17,6 +17,26 @@ A fast, free, open-source **Bikram Sambat (BS) ↔ Gregorian (AD)** date convert
 
 <img src="docs/screenshot-mobile.png" width="260" alt="Mobile screenshot">
 
+## 📦 Install
+
+```bash
+npm install nepali-date-bs
+```
+
+ES module, zero dependencies, Node.js ≥ 18 and modern browsers.
+TypeScript types are included.
+
+```js
+import { adToBs, bsToAd, formatBs, todayBs } from 'nepali-date-bs';
+
+adToBs('2026-11-01');   // { year: 2083, month: 7, day: 15, weekday: 0 }
+bsToAd(2083, 1, 1);     // { year: 2026, month: 4, day: 14, weekday: 2, date: Date }
+formatBs(todayBs(), 'dddd, D MMMM YYYY');
+```
+
+No build step? You can also copy
+[`src/nepali-date.js`](src/nepali-date.js) directly into your project.
+
 ## 📦 Use the library
 
 Copy [`src/nepali-date.js`](src/nepali-date.js) into your project (ES module, works in browsers and Node.js ≥ 18).

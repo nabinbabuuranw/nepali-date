@@ -1,0 +1,22 @@
+name: Bug report
+description: Something converts, formats, or behaves incorrectly
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the exact input and the output you got vs. expected.
+      placeholder: "adToBs('2026-11-01') returned ... but I expected ..."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Package version / commit
+      placeholder: "nepali-date-bs 1.0.0"
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "Node 20 / Chrome 130, timezone Asia/Kathmandu"
